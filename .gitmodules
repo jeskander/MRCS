@@ -1,0 +1,3 @@
+[submodule "MRCS Readiness Score"]
+	path = MRCS Readiness Score
+	url = https://github.com/jeskander/mrcs-readiness-score.git
